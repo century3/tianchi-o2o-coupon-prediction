@@ -1,0 +1,13 @@
+# 线上训练数据 460 MB，超过 GitHub 单文件上限，请按 README 自行下载
+data/ccf_online_stage1_train.csv
+
+# 运行笔记本生成的中间结果，可重新生成
+feature/
+result/
+tmp/
+score/
+sf3_lgb.csv
+
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
