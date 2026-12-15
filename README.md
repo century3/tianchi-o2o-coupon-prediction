@@ -131,7 +131,7 @@ G_j\,w_j+\frac{1}{2}(H_j+\lambda)\,w_j^2+\alpha|w_j|
 令其最小，得到最优叶子值：
 
 ```math
-w_j^{*}=-\frac{T_\alpha(G_j)}{H_j+\lambda},\qquad T_\alpha(G)=\operatorname{sign}(G)\cdot\max\big(|G|-\alpha,\;0\big)
+w_j^{*}=-\frac{T_\alpha(G_j)}{H_j+\lambda},\qquad T_\alpha(G)=\mathrm{sign}(G)\cdot\max\big(|G|-\alpha,\;0\big)
 ```
 
 - $`\lambda`$ 在**分母**上，把叶子值按比例缩小，但不会缩到 0。
